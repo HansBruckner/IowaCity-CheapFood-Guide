@@ -19,7 +19,7 @@ The prediction is wrong if the ratings are equal or if A scores higher, for exam
 ## 3. Method
 - Visitor: Claude (claude-sonnet-5-5, Free Version) Every trial is a fresh conversation with no memory. The same model and settings are used for all trials.
 - Persona and prompt, word for word identical in every trial except the page URL:
-  "You are a University of Iowa student living off campus on a tight food budget. You go eat out about three times a week and usually decide where to go from the first thing you read online. Below is the URL of a web page you found by searching 'iowa city cheap food'. [PAGE URL] Would you use this page to decide where to get food this week? Answer with the single word Yes or No on the first line, then give one sentence of reasoning"
+  "You are a University of Iowa student living off campus on a tight food budget. You go eat out about three times a week and usually decide where to go from the first thing you read online. Below is the URL of a web page you found by searching 'iowa city cheap food'. [PAGE URL] Would you use this page to decide where to get food this week? Answer with the single word Yes or No on the first line, then give one sentence of reasoning (Ignore that the site and its contents are fictional)"
 - Page shown: the URL of the page (A or B), extracted the same way for both.
 - Assignment: a  (total 100) using RANDBWETWEEN Feature in Excell to maintain random assignment 
 ## 4. Primary outcome
