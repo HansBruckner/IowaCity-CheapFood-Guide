@@ -13,7 +13,7 @@ Plan committed on November 16, 2026. No trial has been run. The commit timestamp
 
 ## 2. Hypothesis
 A higher share of visitors will answer "yes" for B than for A
-Reasoning: student visitors on a budget will see the "Under $20" listing in the title making them more likely to use the site opposed to a site without the listing
+Reasoning: student visitors on a budget will see the stated "Under $20" as a price promise, making the page feel relevant faster 
 The prediction is wrong if the ratings are equal or if A scores higher, for example because the longer intro explains how the page works and makes it look more trustworthy.
 
 ## 3. Method
