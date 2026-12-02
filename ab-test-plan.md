@@ -14,8 +14,7 @@ Plan committed on November 16, 2026. No trial has been run. The commit timestamp
 ## 2. Hypothesis
 A higher share of visitors will answer "yes" for B than for A
 Reasoning: student visitors on a budget will see the stated "Under $20" as a price promise, making the page feel relevant faster 
-The prediction is wrong if the ratings are equal or if A scores higher, for example because the longer intro explains how the page works and makes it look more trustworthy.
-
+The prediction is wrong if the ratings are equal or if A scores higher
 ## 3. Method
 - Visitor: Claude (claude-sonnet-5-5, Free Version) Every trial is a fresh conversation with no memory. The same model and settings are used for all trials.
 - Persona and prompt, word for word identical in every trial except the page URL:
